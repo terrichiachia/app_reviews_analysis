@@ -1,0 +1,18 @@
+# Web Scraping
+google-play-scraper==1.2.7
+app-store-scraper==0.3.5
+
+# Database
+pymongo==4.6.1
+dnspython==2.4.2
+
+# Data Preprocessing
+pandas==2.1.4
+numpy==1.26.2
+
+# Tools
+python-dotenv==1.0.0
+tqdm==4.66.1
+loguru==0.7.2
+rich==14.2.0
+

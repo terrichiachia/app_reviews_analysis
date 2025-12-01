@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# 虛擬環境
+venv/
+.env/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Log files
+*.log
+logs/
+
+# 資料檔（如果有大型原始資料，可視情況排除）
+data/
+*.csv
+*.parquet
+
+# dotenv
+.env.*
+.envrc
+
+# OS
+.DS_Store
+Thumbs.db
